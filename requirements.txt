@@ -1,0 +1,6 @@
+networkx
+numpy
+rdkit
+scikit-learn
+torch
+torch-geometric
