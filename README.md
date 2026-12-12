@@ -20,4 +20,4 @@ The code uses Python 3.10 or later. See [requirements.txt](requirements.txt) for
 
 ## Questions and issues
 
-For questions about the paper, implementation, or experimental settings, please [open a GitHub issue](https://github.com/Xiaotong-Huang01/HCSM-Explainer/issues/new). When reporting a bug, please include the dataset, software versions, and a minimal example or error message.
+For questions about the paper, implementation, or experimental settings, please [open a GitHub issue](https://github.com/Xiaotong-Huang01/HCSM/issues/new). When reporting a bug, please include the dataset, software versions, and a minimal example or error message.
